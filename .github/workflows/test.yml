@@ -41,6 +41,15 @@ jobs:
       - name: Set up Vim
         id: vim
         uses: thinca/action-setup-vim@v3.0.3
+        env:
+          # Old Vim's configure fails with GCC 14+ (implicit decls are errors)
+          # and GCC 15 (C23 default).
+          CFLAGS: >-
+            -O2 -std=gnu17
+            -Wno-error=implicit-function-declaration
+            -Wno-error=implicit-int
+            -Wno-error=int-conversion
+            -Wno-error=incompatible-pointer-types
         with:
           vim_version: ${{ matrix.vim }}
           download: never
