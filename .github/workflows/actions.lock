@@ -8,8 +8,8 @@ workflows:
         - 'actions/download-artifact@v8.0.2'
         - 'actions/upload-artifact@v7.0.2'
         - 'cygwin/cygwin-install-action@master'
-        - 'msys2/setup-msys2@v2.33.0'
-        - 'softprops/action-gh-release@v3.0.3'
+        - 'msys2/setup-msys2@v2.34.0'
+        - 'softprops/action-gh-release@v3.0.4'
         - 'thinca/action-setup-vim@v3.0.3'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -32,14 +32,14 @@ dependencies:
         commit: 'sha1-c5eb27ed15a7d44ab7f1692da259c86bf800898d'
         owner_id: 17905883
         repo_id: 367134634
-    'msys2/setup-msys2@v2.33.0':
-        ref: 'v2.33.0'
-        commit: 'sha1-ec48f7c5447b3140e2b088413ae3a55687bccb6e'
+    'msys2/setup-msys2@v2.34.0':
+        ref: 'v2.34.0'
+        commit: 'sha1-3c51bf698df1e37b2261f53cb67797b97761185c'
         owner_id: 6759993
         repo_id: 213203501
-    'softprops/action-gh-release@v3.0.3':
-        ref: 'v3.0.3'
-        commit: 'sha1-efb35369e0ad2afab669f228072c1b0d510eae64'
+    'softprops/action-gh-release@v3.0.4':
+        ref: 'v3.0.4'
+        commit: 'sha1-8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
         owner_id: 2242
         repo_id: 204253808
     'thinca/action-setup-vim@v3.0.3':
